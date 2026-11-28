@@ -37,9 +37,10 @@
 | [Rongguang](https://github.com/Stonewuu/ai-fusion-video) | 基于 Agent 的短剧、漫剧与视频全流程 AI 创作平台。 | 1.5k |
 | [Claude Code Video Toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | 面向 Claude Code 的 AI 原生视频制作工具包。 | 2.1k |
 | [Hyperframes](https://github.com/heygen-com/hyperframes) | 面向 Agent 的 HTML 视频渲染工具，可将网页内容渲染为视频。 | 43.6k |
-| [YouDub-webui](https://github.com/liuzhao1225/YouDub-webui) | 面向 YouTube、Bilibili 的视频本地化、字幕翻译与 AI 配音工具。 | 5.4k |
+| [YouDub Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | YouDub-webui 的后继项目：面向 YouTube、Bilibili 的本地化、字幕翻译与 AI 配音工具。 | 5.9k |
 | [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) | 基于 LLM 的视频字幕生成、断句校正与字幕翻译工具。 | 16.0k |
 | [ComfyUI](https://github.com/comfyanonymous/ComfyUI) | 节点式生成视频、图像与创意工作流。 | 122.8k |
+| [ComfyUI-SeedVR2 Video Upscaler](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler) | ComfyUI 的官方 SeedVR2 视频超分辨率插件。 | 3.0k |
 | [LivePortrait](https://github.com/KlingAIResearch/LivePortrait) | 静态人像驱动与口播视频生成。 | 18.8k |
 | [voicebox](https://github.com/jamiepine/voicebox) | 开源 AI 语音工作室：克隆、口述与生成语音。 | 47.4k |
 | [Whisper](https://github.com/openai/whisper) | 多语种语音识别、字幕与音频转文字。 | 106.1k |
@@ -62,6 +63,7 @@
 | [html-video](https://github.com/nexu-io/html-video) | 面向编程 Agent 的本地 HTML/CSS/数据到 MP4 视频生成工具。 | 4.3k |
 | [MOSS-TTS-Nano](https://github.com/OpenMOSS/MOSS-TTS-Nano) | 可在 CPU 实时运行的轻量多语种语音生成模型。 | 4.0k |
 | [video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 面向 Claude Code 与 Codex 的 AI 电影感产品视频制作技能库。 | 3.5k |
+| [stickman-video-director](https://github.com/kaomei/stickman-video-director) | 将脚本转为带旁白、字幕和音效的动画火柴人短视频的 Agent 技能。 | 8.8k |
 | [rea-video](https://github.com/JuneYaooo/rea-video) | 逐镜头拆解任意视频并给出复刻方法，使用开放的 VIDEO.md 格式。 | 10.3k |
 | [qwen-audio-agent](https://github.com/QwenAudio/qwen-audio-agent) | 支持 AI Agent 实时语音交互的运行时。 | 1.9k |
 | [VoiceStudio](https://github.com/debpalash/VoiceStudio) | 全本地语音克隆、音色设计、视频配音、转写与有声书制作工具。 | 10.1k |
