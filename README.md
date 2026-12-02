@@ -31,11 +31,12 @@
 | --- | --- | ---: |
 | [OpenMontage](https://github.com/calesthio/OpenMontage) | Agent 驱动的视频制作系统，提供制作管线、工具与技能库。 | 44.0k |
 | [OpenCut](https://github.com/OpenCut-app/OpenCut) | 开源 CapCut 替代品，适合影视短片剪辑。 | 79.8k |
+| [ai-video-editor](https://github.com/MartinDelophy/ai-video-editor) | 本地优先的视频编辑器，让创作者与 AI Agent 编辑同一条真实时间线。 | 1.0k |
 | [video-use](https://github.com/browser-use/video-use) | 让编码 Agent 自动完成视频编辑任务。 | 18.1k |
 | [AICON](https://github.com/869413421/ai-moive-studio) | 自然语言驱动的无限画布工作流，覆盖剧本、分镜、素材生成与视频合成。 | 1.5k |
 | [PRINTFILM](https://github.com/yi1108/printfilm) | 用于短视频营销与 AI 短剧创作的开源平台。 | 5.1k |
 | [Rongguang](https://github.com/Stonewuu/ai-fusion-video) | 基于 Agent 的短剧、漫剧与视频全流程 AI 创作平台。 | 1.5k |
-| [Claude Code Video Toolkit](https://github.com/digitalsamba/claude-code-video-toolkit) | 面向 Claude Code 的 AI 原生视频制作工具包。 | 2.1k |
+| [Agent Video Toolkit](https://github.com/digitalsamba/agent-video-toolkit) | Claude Code Video Toolkit 的后继项目：让编码 Agent 完成脚本、配音、配乐、剪辑与渲染。 | 2.9k |
 | [Hyperframes](https://github.com/heygen-com/hyperframes) | 面向 Agent 的 HTML 视频渲染工具，可将网页内容渲染为视频。 | 43.6k |
 | [YouDub Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | YouDub-webui 的后继项目：面向 YouTube、Bilibili 的本地化、字幕翻译与 AI 配音工具。 | 5.9k |
 | [VideoCaptioner](https://github.com/WEIFENG2333/VideoCaptioner) | 基于 LLM 的视频字幕生成、断句校正与字幕翻译工具。 | 16.0k |
