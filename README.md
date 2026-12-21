@@ -122,6 +122,7 @@
 | [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | 可视化 LLM 工作流。 | 55.0k |
 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 可视化 AI 应用构建器。 | 152.6k |
 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | 统一 LLM API、代理与网关。 | 55.1k |
+| [ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel) | 开源自托管 AI API 网关 / Token 中转站系统（Go + React，MIT 协议），支持 OpenAI 与 Anthropic 兼容及跨协议转换、多上游密钥池与自动故障转移、按模型/分组/客户倍率计费与预付余额结算、RPM/TPM 限流，Docker 一键部署。 | 55 |
 | [Vercel AI SDK](https://github.com/vercel/ai) | TypeScript 的 AI 应用与 Agent 开发工具包。 | 26.5k |
 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | 可扩展自托管 AI Web UI。 | 147.3k |
 | [lobehub/lobe-chat](https://github.com/lobehub/lobehub) | 个人 AI 助手工作空间。 | 81.0k |
